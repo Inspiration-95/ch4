@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=e6
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=x\ y\ z
+comment2.target=double\ ma(double,\ double,\ double)
+comment3.params=i
+comment3.target=double\ es(double)
+numComments=4
